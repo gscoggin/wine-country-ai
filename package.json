@@ -34,7 +34,7 @@
     "clsx": "^2.0.0",
     "framer-motion": "^10.16.16",
     "lucide-react": "^0.294.0",
-    "next": "14.2.33",
+    "next": "16.1.6",
     "next-auth": "^4.24.5",
     "openai": "^4.20.1",
     "postcss": "^8",
